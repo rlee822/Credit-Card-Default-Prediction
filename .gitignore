@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# data
+data/raw/*
+data/processed/*
+.DS_Store
+
+# README
+README.html
+README_files/
