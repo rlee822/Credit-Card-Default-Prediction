@@ -10,7 +10,7 @@ flagging accounts early and reducing losses.
 ## Data
 [Default of Credit Card Clients](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients)
 (UCI Machine Learning Repository): 30,000 customers from a bank in Taiwan, 2005.
-Roginal dataset in `data/raw/`.
+Orginal dataset in `data/raw/`.
 
 ## Approach
 1. Exploratory data analysis
